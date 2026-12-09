@@ -6,6 +6,8 @@ banner_y: 36
 
 # 🐂 Bull
 
+> [!tip] 🧠 [[Bulls AI|How the bulls' AI picks their moves]]
+
 <table>
 <colgroup>
 <col style="width: 11%" />

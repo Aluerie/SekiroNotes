@@ -6,6 +6,8 @@ banner_y: 36
 
 # 💦 O'Rin of the Water
 
+> [!tip] 🧠 [[O'Rin AI|How her AI picks her moves]]
+
 <table>
 <colgroup>
 <col style="width: 11%" />

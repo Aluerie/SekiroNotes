@@ -281,6 +281,7 @@ into (after 2nd 🟢<span class="c-green">Deflect</span>)<br />
 <li><p>+3 for 🟢<span class="c-green">Mikiring</span> <span class="c-orange">🈲Stab</span></p></li>
 <li><p>+3 for breaking his <span class="c-royal">🤩Stance</span> (5 hits <span class="c-royal">🤩SC</span>)</p></li>
 <li><p>Resets to 0 when performing <span class="c-orange">🖌️A7 Berserk Combo</span> (or <span class="c-magenta">🎇K1</span>)</p></li>
+<li><p>Posture break (he falls over): set to 0, then to 2 as he gets up</p></li>
 </ol>
 <p>We are interested in it because if this magic number <span class="c-green">&gt;= 2</span> - he is allowed to do the shove as <span class="c-magenta">🎇K5</span> (image 1) for both left sided and right sided <span class="c-magenta">🎇Kengeki Acts</span>.</p>
 <p><img src="assets/doc/doc-image20.webp" width="311" /></p>
