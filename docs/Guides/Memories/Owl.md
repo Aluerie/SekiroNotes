@@ -6,6 +6,8 @@ banner_y: 50
 
 # 🦉 Owl
 
+> [!tip] 🧠 [How his AI picks his moves](https://aluerie.github.io/SekiroBossAI/great-shinobi-owl-ai/)
+
 <table>
 <colgroup>
 <col style="width: 11%" />

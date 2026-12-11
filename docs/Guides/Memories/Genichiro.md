@@ -6,6 +6,8 @@ banner_y: 50
 
 # 🏹 Genichiro
 
+> [!tip] 🧠 [How his AI picks his moves](https://aluerie.github.io/SekiroBossAI/genichiro-ai/)
+
 <table>
 <colgroup>
 <col style="width: 11%" />

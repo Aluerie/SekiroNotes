@@ -6,6 +6,8 @@ banner_y: 50
 
 # 🐲 Divine Dragon
 
+> [!tip] 🧠 [How its AI picks its moves](https://aluerie.github.io/SekiroBossAI/divine-dragon-ai/)
+
 <table>
 <colgroup>
 <col style="width: 11%" />

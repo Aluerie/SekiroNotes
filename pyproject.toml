@@ -1,7 +1,7 @@
 [project]
 name = "SekiroNotes"
 version = "0.1.0"
-description = "Sekiro notes: the website build and the scripts that read the game files"
+description = "Sekiro notes: personal boss guides and challenge-run knowledge, published as a website"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
@@ -13,20 +13,17 @@ dependencies = [
 ]
 
 [dependency-groups]
-clips = [
-    "obsws-python>=1.8.1",
-]
 dev = ["ruff", "ty"]
 # website/import_gdoc/import_gdoc.py; also needs ffmpeg on PATH.
 gdoc = ["pypandoc_binary"]
 
 [tool.uv]
-# Not a package to install: scripts and a website.
+# Not a package to install: a website and its build hooks.
 package = false
 
 [tool.ruff]
 line-length = 120
-extend-exclude = ["bossai/out", "docs", ".site"]
+extend-exclude = ["docs", ".site"]
 
 [tool.ruff.lint]
 select = [
@@ -45,4 +42,4 @@ ignore = [
 ]
 
 [tool.ty.src]
-exclude = ["bossai/out", "docs", ".site"]
+exclude = ["docs", ".site"]

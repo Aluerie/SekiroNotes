@@ -6,7 +6,7 @@ banner_y: 50
 
 # 😇 Sword Saint Isshin
 
-> [!tip] 🧠 [[Sword Saint Isshin AI|How his AI picks his moves]]
+> [!tip] 🧠 [How his AI picks his moves](https://aluerie.github.io/SekiroBossAI/sword-saint-isshin-ai/)
 
 <table>
 <colgroup>

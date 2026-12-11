@@ -6,7 +6,7 @@ banner_y: 36
 
 # 🐂 Bull
 
-> [!tip] 🧠 [[Bulls AI|How the bulls' AI picks their moves]]
+> [!tip] 🧠 [How the bulls' AI picks their moves](https://aluerie.github.io/SekiroBossAI/bulls-ai/)
 
 <table>
 <colgroup>

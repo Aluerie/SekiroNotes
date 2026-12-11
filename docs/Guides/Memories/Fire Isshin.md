@@ -6,7 +6,7 @@ banner_y: 50
 
 # 🔥 Fire Isshin
 
-> [!tip] 🧠 [[Fire Isshin AI|How his AI picks his moves]]
+> [!tip] 🧠 [How his AI picks his moves](https://aluerie.github.io/SekiroBossAI/fire-isshin-ai/)
 
 🔥Fire Isshin: [Bilibili](https://wiki.biligame.com/sekiro/%E4%B9%89%E7%88%B6) / [Fandom](https://sekiro-shadows-die-twice.fandom.com/wiki/Isshin_Ashina_(Shura))
 

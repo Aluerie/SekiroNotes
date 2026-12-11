@@ -16,14 +16,10 @@ draft_docs: |
 
 hooks:
   - website/hooks/obsidian.py
-  - website/hooks/clips.py
+  - website/hooks/redirects.py
 
 extra_css:
   - assets/sekiro.css
-
-extra_javascript:
-  - assets/bossai/bossai.js
-  - assets/page-toc.js
 
 theme:
   name: material
@@ -80,3 +76,41 @@ markdown_extensions:
   - pymdownx.emoji:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+# Pages that moved to another site: old path -> new URL. website/hooks/redirects.py writes a redirect page for each.
+extra:
+  moved:
+    "boss-ai/ape-duo-ai/": "https://aluerie.github.io/SekiroBossAI/ape-duo-ai/"
+    "boss-ai/armored-warrior-ai/": "https://aluerie.github.io/SekiroBossAI/armored-warrior-ai/"
+    "boss-ai/ashina-elite-ai/": "https://aluerie.github.io/SekiroBossAI/ashina-elite-ai/"
+    "boss-ai/bulls-ai/": "https://aluerie.github.io/SekiroBossAI/bulls-ai/"
+    "boss-ai/chained-ogre-ai/": "https://aluerie.github.io/SekiroBossAI/chained-ogre-ai/"
+    "boss-ai/corrupted-monk-ai/": "https://aluerie.github.io/SekiroBossAI/corrupted-monk-ai/"
+    "boss-ai/demon-of-hatred-ai/": "https://aluerie.github.io/SekiroBossAI/demon-of-hatred-ai/"
+    "boss-ai/divine-dragon-ai/": "https://aluerie.github.io/SekiroBossAI/divine-dragon-ai/"
+    "boss-ai/drunkards-ai/": "https://aluerie.github.io/SekiroBossAI/drunkards-ai/"
+    "boss-ai/emma-ai/": "https://aluerie.github.io/SekiroBossAI/emma-ai/"
+    "boss-ai/enshin-of-misen-ai/": "https://aluerie.github.io/SekiroBossAI/enshin-of-misen-ai/"
+    "boss-ai/fire-isshin-ai/": "https://aluerie.github.io/SekiroBossAI/fire-isshin-ai/"
+    "boss-ai/folding-screen-monkeys-ai/": "https://aluerie.github.io/SekiroBossAI/folding-screen-monkeys-ai/"
+    "boss-ai/generals-ai/": "https://aluerie.github.io/SekiroBossAI/generals-ai/"
+    "boss-ai/genichiro-ai/": "https://aluerie.github.io/SekiroBossAI/genichiro-ai/"
+    "boss-ai/great-shinobi-owl-ai/": "https://aluerie.github.io/SekiroBossAI/great-shinobi-owl-ai/"
+    "boss-ai/guardian-ape-ai/": "https://aluerie.github.io/SekiroBossAI/guardian-ape-ai/"
+    "boss-ai/gyoubu-oniwa-ai/": "https://aluerie.github.io/SekiroBossAI/gyoubu-oniwa-ai/"
+    "boss-ai/headless-ai/": "https://aluerie.github.io/SekiroBossAI/headless-ai/"
+    "boss-ai/inner-father-ai/": "https://aluerie.github.io/SekiroBossAI/inner-father-ai/"
+    "boss-ai/inner-genichiro-ai/": "https://aluerie.github.io/SekiroBossAI/inner-genichiro-ai/"
+    "boss-ai/inner-isshin-ai/": "https://aluerie.github.io/SekiroBossAI/inner-isshin-ai/"
+    "boss-ai/lady-butterfly-ai/": "https://aluerie.github.io/SekiroBossAI/lady-butterfly-ai/"
+    "boss-ai/lone-shadows-ai/": "https://aluerie.github.io/SekiroBossAI/lone-shadows-ai/"
+    "boss-ai/long-arm-centipede-ai/": "https://aluerie.github.io/SekiroBossAI/long-arm-centipede-ai/"
+    "boss-ai/mist-noble-ai/": "https://aluerie.github.io/SekiroBossAI/mist-noble-ai/"
+    "boss-ai/orin-ai/": "https://aluerie.github.io/SekiroBossAI/orin-ai/"
+    "boss-ai/okami-leader-shizu-ai/": "https://aluerie.github.io/SekiroBossAI/okami-leader-shizu-ai/"
+    "boss-ai/owl-father-ai/": "https://aluerie.github.io/SekiroBossAI/owl-father-ai/"
+    "boss-ai/seven-spears-ai/": "https://aluerie.github.io/SekiroBossAI/seven-spears-ai/"
+    "boss-ai/shichimen-warrior-ai/": "https://aluerie.github.io/SekiroBossAI/shichimen-warrior-ai/"
+    "boss-ai/snake-eyes-ai/": "https://aluerie.github.io/SekiroBossAI/snake-eyes-ai/"
+    "boss-ai/sword-saint-isshin-ai/": "https://aluerie.github.io/SekiroBossAI/sword-saint-isshin-ai/"
+    "boss-ai/underwater-headless-ai/": "https://aluerie.github.io/SekiroBossAI/underwater-headless-ai/"

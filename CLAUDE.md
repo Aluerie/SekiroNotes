@@ -15,16 +15,18 @@ Obsidian vault in `docs/`, published with Material for MkDocs. `website/hooks/ob
 - Styles live only in `docs/.obsidian/snippets/sekiro.css`, which is published as `assets/sekiro.css`.
 - Page order in the navigation comes from `.nav.yml` files; add new pages there.
 - Large videos go on YouTube; only short clips go in `docs/assets/clips/`.
+- Each boss guide links to its AI page on the SekiroBossAI site with a plain URL under its title: `> [!tip] 🧠 [How his AI picks his moves](https://aluerie.github.io/SekiroBossAI/gyoubu-oniwa-ai/)`. The two vaults can't wikilink each other.
 
 ## 🔧 Checking changes
 
 - `NO_MKDOCS_2_WARNING=1 uv run mkdocs build` must finish without warnings. Broken wikilinks and images are reported as warnings.
-- Python: `uv run ruff check`, `uv run ruff format --check` and `uv run ty check` must pass. Dependencies live in `pyproject.toml` (`uv add`, groups `dev` and `gdoc`), locked in `uv.lock`.
+- Python: `uv run ruff check`, `uv run ruff format --check` and `uv run ty check` must pass (`ty` needs the `gdoc` group: `uv sync --group gdoc`). Dependencies live in `pyproject.toml` (`uv add`, groups `dev` and `gdoc`), locked in `uv.lock`.
 
-## 🧠 Boss AI
+## 🧭 Related repos
 
-`python -m bossai cXXXX` extracts a boss's decompiled AI scripts, attacks and animation timelines into `bossai/out/cXXXX-Name/` (e.g. `c5080-Gyoubu-Oniwa`, named by `gamedata.names.chr_folder`), which is committed together with a hand-written `README.md` summing up that boss's AI. `bossai/README.md` explains how to read them; charts are drawn on the website from `docs/assets/bossai/cXXXX.json` (see "Charts on the website" in that README). Shared game-file readers live in `gamedata/`, with all game and tool paths in `gamedata/paths.py`.
+These used to live here and moved out, with their history, on 2026-12-11:
 
-## 🎞️ Boss clips
-
-`python -m clips` cuts boss move clips for the flowchart cards out of OBS recordings, timed by SekiroTool's animation logs, and publishes them to the separate SekiroClips repo (GitHub Pages). `clips/README.md` has the workflow.
+- **SekiroBossAI** (`D:\CODE\SekiroBossAI`): boss AI extraction (`bossai`), game-file readers (`gamedata`), boss move clips (`clips`) and the AI pages, on their own website. It has its own copy of `sekiro.css` and `obsidian.py`; a fix to shared styles or the hook may apply to both. Old `boss-ai/...` URLs here redirect to it (`extra.moved` in `mkdocs.yml`).
+- **SekiroClips** (`D:\CODE\SekiroClips`): the clip media, published from SekiroBossAI.
+- **SekiroRouting** (`D:\CODE\SekiroRouting`): route calculator, LiveSplit splits and autosplit flags.
+- **LiveSplit.AutoHitCounter** (`D:\CODE\LiveSplit.AutoHitCounter`): AutoHitCounter hits per split in LiveSplit.

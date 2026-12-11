@@ -6,6 +6,8 @@ banner_y: 36
 
 # 🐓 Generals
 
+> [!tip] 🧠 [How the generals' AI picks their moves](https://aluerie.github.io/SekiroBossAI/generals-ai/)
+
 <table>
 <colgroup>
 <col style="width: 11%" />

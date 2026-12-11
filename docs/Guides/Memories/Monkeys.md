@@ -6,6 +6,8 @@ banner_y: 50
 
 # 🙈🙉🙊🐵 Monkeys
 
+> [!tip] 🧠 [How the monkeys' AI picks their moves](https://aluerie.github.io/SekiroBossAI/folding-screen-monkeys-ai/)
+
 <table>
 <colgroup>
 <col style="width: 11%" />

@@ -5,6 +5,8 @@ banner_y: 54
 
 # 🤖 How to read AI files
 
+> [!tip] 🧠 The bosses' AI, read this way and charted move by move: [Sekiro Boss AI](https://aluerie.github.io/SekiroBossAI/)
+
 ## Links and Disclaimers
 
 - [Tutorial on Creating and Changing Enemy AI - by ElaDiDu](https://docs.google.com/document/d/e/2PACX-1vTbygMNnCuicYcs6u0ZVFsKV54YzNb4ZvlZiaTCBFVF5TqXWV7N6axiqR--fieMRMtV-ik1FsKuC7q6/pub) - super useful ;

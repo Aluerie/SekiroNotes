@@ -6,6 +6,8 @@ banner_y: 36
 
 # 🎩 Shichikek
 
+> [!tip] 🧠 [How the Shichimen Warriors' AI picks their moves](https://aluerie.github.io/SekiroBossAI/shichimen-warrior-ai/)
+
 [Shichimen Warrior NG+7 AP1 NKC + DB Hitless](https://www.youtube.com/watch?v=sHGIsHaPSNE)
 
 🧙‍♂️Shichimen 1 [Bilibili](https://wiki.biligame.com/sekiro/%E4%B8%83%E9%9D%A2%E6%AD%A6%E5%A3%AB%EF%BC%88%E5%9C%B0%E7%89%A2%EF%BC%89)

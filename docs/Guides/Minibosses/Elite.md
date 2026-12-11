@@ -6,6 +6,8 @@ banner_y: 36
 
 # 🤵 Elite
 
+> [!tip] 🧠 [How the Elites' AI picks their moves](https://aluerie.github.io/SekiroBossAI/ashina-elite-ai/)
+
 <table>
 <colgroup>
 <col style="width: 11%" />

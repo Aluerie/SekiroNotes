@@ -6,6 +6,8 @@ banner_y: 50
 
 # 🍷 Corrupted Monk
 
+> [!tip] 🧠 [How her AI picks her moves](https://aluerie.github.io/SekiroBossAI/corrupted-monk-ai/)
+
 ## 🧢 Fake Monk / True Monk P1-2
 
 <table>

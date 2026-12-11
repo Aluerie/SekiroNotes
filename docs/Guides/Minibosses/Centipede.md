@@ -6,6 +6,8 @@ banner_y: 36
 
 # 🔫 Centipede
 
+> [!tip] 🧠 [How the centipedes' AI picks their moves](https://aluerie.github.io/SekiroBossAI/long-arm-centipede-ai/)
+
 🐛Giraffe: [Bilibili](https://wiki.biligame.com/sekiro/%E9%95%BF%E7%88%AA%E8%9C%88%E8%9A%A3_%E5%B3%B0%E4%BA%91) / [Fandom](https://sekiro-shadows-die-twice.fandom.com/wiki/Long-arm_Centipede_Giraffe)
 
 🐛Sen'un:

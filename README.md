@@ -16,14 +16,20 @@ Personal Sekiro knowledge base: boss guides, mechanics, challenge-run tips and a
 | `docs/_templates/` | Obsidian templates, not published |
 | `mkdocs.yml` | Website settings: theme, colours, plugins |
 | `website/hooks/obsidian.py` | Converts Obsidian syntax for the website |
+| `website/hooks/redirects.py` | Redirects pages that moved to another site (`extra.moved` in `mkdocs.yml`) |
 | `website/overrides/` | Theme override that draws page banners |
 | `website/import_gdoc/` | One-off Google Docs importer |
-| `gamedata/` | Readers for Sekiro's game files (archives, params, animation timelines). Game and tool paths are in `paths.py` |
-| `bossai/` | Reads a boss's AI from the game files and charts how it picks moves |
-| `clips/` | Cuts boss move clips out of recordings for the flowchart cards; they are hosted in the [SekiroClips](https://github.com/Aluerie/SekiroClips) repo |
-| `routing/` | Calculator for the fastest All Unique Bosses route |
 | `private/` | Personal files, not committed (the Google Docs export) |
 | `TODO.md` | Open tasks for this repo |
+
+## 🧭 Related repos
+
+| Repo | What |
+|---|---|
+| [SekiroBossAI](https://github.com/Aluerie/SekiroBossAI) | How each boss's AI picks its moves, read from the game files, on [its own website](https://aluerie.github.io/SekiroBossAI/). Each guide here links to its boss's page there |
+| [SekiroClips](https://github.com/Aluerie/SekiroClips) | The boss move clips on SekiroBossAI's chart cards |
+| [SekiroRouting](https://github.com/Aluerie/SekiroRouting) | Fastest no-hit boss routes, with LiveSplit splits and autosplits |
+| [LiveSplit.AutoHitCounter](https://github.com/Aluerie/LiveSplit.AutoHitCounter) | Hits per split in LiveSplit, from AutoHitCounter |
 
 ## 📝 Writing in Obsidian
 
@@ -44,7 +50,7 @@ uv sync
 uv run mkdocs serve
 ```
 
-Then open <http://127.0.0.1:8000>. The page reloads on every save, and drafts are visible here. Boss move clips play from the local SekiroClips folder, so new ones show up before they are pushed.
+Then open <http://127.0.0.1:8000>. The page reloads on every save, and drafts are visible here.
 
 ## 📥 Importing from Google Docs
 
@@ -63,5 +69,3 @@ uv run website/import_gdoc/import_gdoc.py "private/export.docx"
 Every push to `main` builds and deploys the site to GitHub Pages via `.github/workflows/deploy.yml`.
 
 One-time setup: create the GitHub repo, push, and set the repo's **Settings → Pages → Source** to **GitHub Actions**.
-
-Boss move clips are published separately, to the SekiroClips repo: see [`clips/README.md`](clips/README.md).

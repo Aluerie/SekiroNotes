@@ -6,7 +6,7 @@ banner_y: 50
 
 # 🏇 Gyoubu Oniwa
 
-> [!tip] 🧠 [[Gyoubu Oniwa AI|How his AI picks his moves]]
+> [!tip] 🧠 [How his AI picks his moves](https://aluerie.github.io/SekiroBossAI/gyoubu-oniwa-ai/)
 
 <table>
 <colgroup>

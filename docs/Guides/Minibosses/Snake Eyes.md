@@ -6,6 +6,8 @@ banner_y: 36
 
 # 🐍 Snake Eyes
 
+> [!tip] 🧠 [How the Snake Eyes' AI picks their moves](https://aluerie.github.io/SekiroBossAI/snake-eyes-ai/)
+
 <table>
 <colgroup>
 <col style="width: 11%" />

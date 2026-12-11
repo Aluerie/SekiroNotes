@@ -6,6 +6,8 @@ banner_y: 50
 
 # 💃 Emma
 
+> [!tip] 🧠 [How her AI picks her moves](https://aluerie.github.io/SekiroBossAI/emma-ai/)
+
 <table>
 <colgroup>
 <col style="width: 11%" />

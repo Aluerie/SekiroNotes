@@ -6,6 +6,8 @@ banner_y: 36
 
 # 🥷🏻 Lone Shadows
 
+> [!tip] 🧠 [How the Lone Shadows' AI picks their moves](https://aluerie.github.io/SekiroBossAI/lone-shadows-ai/)
+
 <table>
 <colgroup>
 <col style="width: 11%" />
