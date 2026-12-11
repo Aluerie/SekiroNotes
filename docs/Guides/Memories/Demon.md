@@ -6,7 +6,7 @@ banner_y: 50
 
 # 😈 Demon
 
-> [!tip] 🧠 [How his AI picks his moves](https://aluerie.github.io/SekiroBossAI/demon-of-hatred-ai/)
+> [!tip] 🧠 [How his AI picks his moves](https://aluerie.github.io/SekiroBossAI/demon-of-hatred/)
 
 <table>
 <colgroup>

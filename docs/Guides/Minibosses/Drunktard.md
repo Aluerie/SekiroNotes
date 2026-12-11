@@ -6,7 +6,7 @@ banner_y: 36
 
 # 🍺 Drunktard
 
-> [!tip] 🧠 [How the drunkards' AI picks their moves](https://aluerie.github.io/SekiroBossAI/drunkards-ai/)
+> [!tip] 🧠 [How the drunkards' AI picks their moves](https://aluerie.github.io/SekiroBossAI/drunkards/)
 
 <table>
 <colgroup>

@@ -6,7 +6,7 @@ banner_y: 36
 
 # 🌁 Mist Noble
 
-> [!tip] 🧠 [How his AI picks his moves](https://aluerie.github.io/SekiroBossAI/mist-noble-ai/)
+> [!tip] 🧠 [How his AI picks his moves](https://aluerie.github.io/SekiroBossAI/mist-noble/)
 
 <table>
 <colgroup>

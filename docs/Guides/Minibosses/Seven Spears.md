@@ -6,7 +6,7 @@ banner_y: 36
 
 # 🍢 Seven Spears
 
-> [!tip] 🧠 [How the Seven Spears' AI picks their moves](https://aluerie.github.io/SekiroBossAI/seven-spears-ai/)
+> [!tip] 🧠 [How the Seven Spears' AI picks their moves](https://aluerie.github.io/SekiroBossAI/seven-spears/)
 
 <table>
 <colgroup>

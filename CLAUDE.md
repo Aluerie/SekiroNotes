@@ -15,7 +15,7 @@ Obsidian vault in `docs/`, published with Material for MkDocs. `website/hooks/ob
 - Styles live only in `docs/.obsidian/snippets/sekiro.css`, which is published as `assets/sekiro.css`.
 - Page order in the navigation comes from `.nav.yml` files; add new pages there.
 - Large videos go on YouTube; only short clips go in `docs/assets/clips/`.
-- Each boss guide links to its AI page on the SekiroBossAI site with a plain URL under its title: `> [!tip] 🧠 [How his AI picks his moves](https://aluerie.github.io/SekiroBossAI/gyoubu-oniwa-ai/)`. The two vaults can't wikilink each other.
+- Each boss guide links to its AI page on the SekiroBossAI site with a plain URL under its title: `> [!tip] 🧠 [How his AI picks his moves](https://aluerie.github.io/SekiroBossAI/gyoubu-oniwa/)`. The two vaults can't wikilink each other.
 
 ## 🔧 Checking changes
 

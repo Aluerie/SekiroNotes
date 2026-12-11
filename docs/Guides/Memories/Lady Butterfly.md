@@ -6,7 +6,7 @@ banner_y: 50
 
 # 🦋 Lady Butterfly
 
-> [!tip] 🧠 [How her AI picks her moves](https://aluerie.github.io/SekiroBossAI/lady-butterfly-ai/)
+> [!tip] 🧠 [How her AI picks her moves](https://aluerie.github.io/SekiroBossAI/lady-butterfly/)
 
 <table>
 <colgroup>

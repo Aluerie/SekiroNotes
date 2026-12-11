@@ -6,7 +6,7 @@ banner_y: 36
 
 # 🩻 Headless (Surface)
 
-> [!tip] 🧠 [How its AI picks its moves](https://aluerie.github.io/SekiroBossAI/headless-ai/)
+> [!tip] 🧠 [How its AI picks its moves](https://aluerie.github.io/SekiroBossAI/headless/)
 
 <table>
 <colgroup>

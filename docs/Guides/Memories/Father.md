@@ -6,7 +6,7 @@ banner_y: 50
 
 # 🎅 Father
 
-> [!tip] 🧠 [How his AI picks his moves](https://aluerie.github.io/SekiroBossAI/owl-father-ai/)
+> [!tip] 🧠 [How his AI picks his moves](https://aluerie.github.io/SekiroBossAI/owl-father/)
 
 <table>
 <colgroup>

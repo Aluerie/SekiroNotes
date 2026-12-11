@@ -6,7 +6,7 @@ banner_y: 36
 
 # 👹 Chained Ogre
 
-> [!tip] 🧠 [How his AI picks his moves](https://aluerie.github.io/SekiroBossAI/chained-ogre-ai/)
+> [!tip] 🧠 [How his AI picks his moves](https://aluerie.github.io/SekiroBossAI/chained-ogre/)
 
 <table>
 <colgroup>

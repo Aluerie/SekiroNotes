@@ -6,7 +6,7 @@ banner_y: 50
 
 # 🏹 Genichiro
 
-> [!tip] 🧠 [How his AI picks his moves](https://aluerie.github.io/SekiroBossAI/genichiro-ai/)
+> [!tip] 🧠 [How his AI picks his moves](https://aluerie.github.io/SekiroBossAI/genichiro/)
 
 <table>
 <colgroup>

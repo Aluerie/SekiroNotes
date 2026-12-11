@@ -6,7 +6,7 @@ banner_y: 36
 
 # ♿ Enshin
 
-> [!tip] 🧠 [How his AI picks his moves](https://aluerie.github.io/SekiroBossAI/enshin-of-misen-ai/)
+> [!tip] 🧠 [How his AI picks his moves](https://aluerie.github.io/SekiroBossAI/enshin-of-misen/)
 
 <table>
 <colgroup>

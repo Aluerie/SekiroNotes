@@ -6,7 +6,7 @@ banner_y: 36
 
 # 💦 O'Rin of the Water
 
-> [!tip] 🧠 [How her AI picks her moves](https://aluerie.github.io/SekiroBossAI/orin-ai/)
+> [!tip] 🧠 [How her AI picks her moves](https://aluerie.github.io/SekiroBossAI/orin/)
 
 <table>
 <colgroup>

@@ -6,7 +6,7 @@ banner_y: 50
 
 # 🦧 Ape
 
-> [!tip] 🧠 [How its AI picks its moves](https://aluerie.github.io/SekiroBossAI/guardian-ape-ai/)
+> [!tip] 🧠 [How its AI picks its moves](https://aluerie.github.io/SekiroBossAI/guardian-ape/)
 
 ## 🦧 Ape P1
 

@@ -6,7 +6,7 @@ banner_y: 36
 
 # 💐 Shizu
 
-> [!tip] 🧠 [How his AI picks his moves](https://aluerie.github.io/SekiroBossAI/okami-leader-shizu-ai/)
+> [!tip] 🧠 [How his AI picks his moves](https://aluerie.github.io/SekiroBossAI/okami-leader-shizu/)
 
 <table>
 <colgroup>

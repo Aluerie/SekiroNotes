@@ -6,7 +6,7 @@ banner_y: 36
 
 # 🤽‍♂️ Underwater Headless
 
-> [!tip] 🧠 [How its AI picks its moves](https://aluerie.github.io/SekiroBossAI/underwater-headless-ai/)
+> [!tip] 🧠 [How its AI picks its moves](https://aluerie.github.io/SekiroBossAI/underwater-headless/)
 
 <table>
 <colgroup>

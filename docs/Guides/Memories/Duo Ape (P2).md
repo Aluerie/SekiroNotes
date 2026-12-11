@@ -6,7 +6,7 @@ banner_y: 50
 
 # 🦧🦧 Duo Ape (P2)
 
-> [!tip] 🧠 [How the apes' AI picks their moves](https://aluerie.github.io/SekiroBossAI/ape-duo-ai/)
+> [!tip] 🧠 [How the apes' AI picks their moves](https://aluerie.github.io/SekiroBossAI/ape-duo/)
 
 <table>
 <colgroup>
